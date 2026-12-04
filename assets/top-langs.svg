@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="212" viewBox="0 0 400 212">
+<text x="24" y="36" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#5B8BB8">Top Languages</text>
+<clipPath id="bar"><rect x="24" y="52" width="352" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="24.0" y="52" width="255.3" height="10" fill="#4F7FAE"/>
+<rect x="278.8" y="52" width="49.3" height="10" fill="#6690BC"/>
+<rect x="327.6" y="52" width="28.9" height="10" fill="#7BA3CC"/>
+<rect x="356.0" y="52" width="18.7" height="10" fill="#A3C1E0"/>
+<rect x="374.2" y="52" width="2.3" height="10" fill="#C9DBEE"/>
+</g>
+<circle cx="30" cy="87" r="5" fill="#4F7FAE"/>
+<text x="42" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7A8194">TypeScript <tspan font-weight="700" fill="#5B8BB8">72.4%</tspan></text>
+<circle cx="210" cy="87" r="5" fill="#6690BC"/>
+<text x="222" y="92" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7A8194">PLpgSQL <tspan font-weight="700" fill="#5B8BB8">13.9%</tspan></text>
+<circle cx="30" cy="113" r="5" fill="#7BA3CC"/>
+<text x="42" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7A8194">HTML <tspan font-weight="700" fill="#5B8BB8">8.1%</tspan></text>
+<circle cx="210" cy="113" r="5" fill="#A3C1E0"/>
+<text x="222" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7A8194">Python <tspan font-weight="700" fill="#5B8BB8">5.2%</tspan></text>
+<circle cx="30" cy="139" r="5" fill="#C9DBEE"/>
+<text x="42" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#7A8194">JavaScript <tspan font-weight="700" fill="#5B8BB8">0.5%</tspan></text>
+</svg>
