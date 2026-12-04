@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=transparent&height=150&section=header&text=Minsun%20Kim&fontSize=56&fontColor=5B8BB8&fontAlignY=40&desc=AI%20Planning%20%C2%B7%20Data%20Analysis%20%C2%B7%20AX%20Automation&descSize=17&descAlignY=72&descColor=7BA3CC" width="100%" />
 
 <a href="https://github.com/vivianakim">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=5B8BB8&center=true&vCenter=true&width=560&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C+%EA%B9%80%EB%AF%BC%EC%84%A0%EC%9D%B4%EC%97%90%EC%9A%94;%EC%9A%B4%EC%98%81+%ED%9D%90%EB%A6%84%EC%9D%84+%ED%88%B4%EB%A1%9C+%EB%A7%8C%EB%93%A4%EC%96%B4%EC%9A%94;AI+%ED%99%9C%EC%9A%A9+%EA%B8%B0%ED%9A%8D+%C2%B7+%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B6%84%EC%84%9D+%C2%B7+AX+%EC%9E%90%EB%8F%99%ED%99%94" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=5B8BB8&center=true&vCenter=true&width=560&lines=%EA%B0%80%EC%84%A4%EC%9D%84+%EC%84%B8%EC%9A%B0%EA%B3%A0%2C+%EC%9E%91%EA%B2%8C+%EB%A7%8C%EB%93%A4%EC%96%B4+%ED%99%95%EC%9D%B8%ED%95%B4%EC%9A%94;%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C+%ED%8C%90%EB%8B%A8%ED%95%98%EA%B3%A0%2C+%EB%B0%98%EB%B3%B5%EC%9D%80+%EC%9E%90%EB%8F%99%ED%99%94%ED%95%B4%EC%9A%94;AI%EB%A1%9C+%EC%9D%BC%ED%95%98%EB%8A%94+%EB%B0%A9%EC%8B%9D%EC%9D%84+%EB%8B%A4%EC%8B%9C+%EC%84%A4%EA%B3%84%ED%95%B4%EC%9A%94" alt="typing" />
 </a>
 
 <br/><br/>
